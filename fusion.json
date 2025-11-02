@@ -1,0 +1,14 @@
+{
+    "name": "Box",
+    "description": "A PHP DI Container.",
+    "id": "valvoid/box",
+    "version": "1.0.0",
+    "structure":  {
+        "/state": "stateful"
+    },
+    "environment": {
+        "php": {
+            "version": "8.1.0"
+        }
+    }
+}
