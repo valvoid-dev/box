@@ -98,7 +98,7 @@ class Box
     /**
      * Returns an instance of the given class.
      *
-     * @template T
+     * @template T of object
      * @param class-string<T> $class Fully qualified class name.
      * @param mixed ...$arguments Named arguments (parameter => value)
      * applied on-demand to all classes instantiated during the
@@ -107,7 +107,7 @@ class Box
      * @throws Exception If the dependency cannot be resolved or
      * instantiated.
      */
-    public function get(string $class, mixed ...$arguments)
+    public function get(string $class, mixed ...$arguments): object
     {
         try {
             return $this->getObject($class, ...$arguments);
