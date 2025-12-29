@@ -9,23 +9,9 @@ The separated [documentation repository](https://gitlab.com/valvoid/box/docs)
 also has the [user-friendly output](https://valvoid.com/registry/packages/104/box-php-dependency-injection-container/docs/prologue/box) and contains information about the
 following key features:
 
-### Default Arguments
-
-Predefine constructor values for specific parameters of a class. Whenever 
-the container creates an instance, these defaults are automatically 
-applied, reducing boilerplate and ensuring consistent object initialization.
-
-### On-Demand Arguments
-
-Provide temporary arguments to override default constructor values. This 
-feature allows you to customize dependencies on the fly without changing 
-the predefined defaults.
-
-### Recyclable Instances 
-
-Mark classes as shareable so the container instantiates them only once
-and returns the same object reference for subsequent requests and 
-injections.
+- **Default Arguments**: Predefine constructor values.
+- **On-Demand Arguments**: Override default constructor values.
+- **Recyclable Instances**: Share objects by reference.
 
 ## Contribution
 
