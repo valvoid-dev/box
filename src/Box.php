@@ -176,6 +176,10 @@ class Box
                     array_key_exists($name, $this->arguments[$class]))
                     $params[$name] = $this->arguments[$class][$name];
 
+                // use default
+                elseif ($param->isDefaultValueAvailable())
+                    $params[$name] = $param->getDefaultValue();
+
                 else {
                     $type = $param->getType();
 
