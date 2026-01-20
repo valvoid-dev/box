@@ -180,6 +180,10 @@ class Box
                 elseif ($param->isDefaultValueAvailable())
                     $params[$name] = $param->getDefaultValue();
 
+                // has builtin default
+                elseif ($param->isVariadic())
+                    continue;
+
                 else {
                     $type = $param->getType();
 
