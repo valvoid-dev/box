@@ -19,9 +19,9 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
-namespace Valvoid\Box\Tests\Mocks;
-
-class PointMock
-{
-    public function __construct(public float $x, public float $y) {}
-}
+return [
+    "structure" => [
+        "/configs/reflex.php" => ":valvoid/reflex/config",
+        "/dependencies" => "valvoid.com/valvoid/reflex/1.0.0"
+    ]
+];

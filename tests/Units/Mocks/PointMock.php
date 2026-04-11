@@ -19,22 +19,9 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
-$CI_COMMIT_TAG = getenv("CI_COMMIT_TAG");
-$metadata = file_get_contents(__DIR__ . '/../fusion.json');
+namespace Valvoid\Box\Tests\Units\Mocks;
 
-if ($metadata === false) {
-    echo "Can't read fusion.json";
-    exit(1);
-}
-
-$metadata = json_decode($metadata, true);
-
-if ($metadata === null) {
-    echo "Can't decode fusion.json";
-    exit(1);
-}
-
-if ($metadata["version"] != $CI_COMMIT_TAG) {
-    echo "Package version does not match release tag";
-    exit(1);
+class PointMock
+{
+    public function __construct(public float $x, public float $y) {}
 }

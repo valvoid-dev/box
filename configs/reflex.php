@@ -19,6 +19,12 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
-namespace Valvoid\Box\Tests\Mocks;
+$root = dirname(__DIR__);
+$tests = "$root/tests";
 
-abstract class AbstractMock {}
+return [
+    "units" => [
+        "code" => "$root/src",
+        "tests" => "$tests/Units"
+    ]
+];

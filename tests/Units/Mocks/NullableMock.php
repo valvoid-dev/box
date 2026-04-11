@@ -19,9 +19,13 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
-namespace Valvoid\Box\Tests\Mocks;
+namespace Valvoid\Box\Tests\Units\Mocks;
 
-class ChainMock
+class NullableMock
 {
-    public function __construct(public PointMock $point) {}
+    public function __construct(
+        public string $one,
+        public ?string $two,
+        public ?string $three,
+    ) {}
 }
