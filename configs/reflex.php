@@ -26,5 +26,8 @@ return [
     "units" => [
         "code" => "$root/src",
         "tests" => "$tests/Units"
+    ],
+    "integrations" => [
+        "tests" =>  "$tests/Integrations",
     ]
 ];
