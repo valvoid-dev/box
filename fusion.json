@@ -2,7 +2,7 @@
     "name": "Box",
     "description": "A PHP DI Container.",
     "id": "valvoid/box",
-    "version": "1.0.0",
+    "version": "1.2.0",
     "structure":  {
         "/state": "stateful"
     },
