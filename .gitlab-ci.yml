@@ -11,6 +11,10 @@ build development package:
   image: valvoid/fusion:1
   script:
     - fusion build
+  rules:
+    changes:
+      - src/**/*
+      - tests/**/*
   artifacts:
     name: dev-package-build
     paths:
