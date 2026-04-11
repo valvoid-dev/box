@@ -12,9 +12,9 @@ build development package:
   script:
     - fusion build
   rules:
-    changes:
-      - src/**/*
-      - tests/**/*
+    - changes:
+        - src/**/*
+        - tests/**/*
   artifacts:
     name: dev-package-build
     paths:
