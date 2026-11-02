@@ -2,14 +2,14 @@
     "name": "Box",
     "description": "A PHP DI Container.",
     "id": "valvoid/box",
-    "version": "2.0.0",
+    "version": "3.0.0",
     "structure":  {
         "/state": "stateful"
     },
     "license": "GPL-3.0-or-later",
     "environment": {
         "php": {
-            "version": "8.2.0"
+            "version": "8.3.0"
         }
     }
 }
