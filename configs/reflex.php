@@ -20,7 +20,14 @@
  */
 
 $root = dirname(__DIR__);
-$config["units"]["tests"] = "$root/tests/Units";
+$config = [
+    "units" => [
+        "tests" => "$root/tests/Units"
+    ],
+    "integrations" => [
+        "tests" =>  "$root/tests/Integrations",
+    ]
+];
 
 if (extension_loaded("xdebug"))
     $config["units"]["code"] = "$root/src";
