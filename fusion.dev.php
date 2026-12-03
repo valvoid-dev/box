@@ -20,9 +20,6 @@
  */
 
 return [
-    // fake version to bypass circular dependency
-    // must be existing registry release
-    "version" => "1.2.0",
     "structure" => [
         "/configs/reflex.php" => ":valvoid/reflex/config",
         "/dependencies" => [
