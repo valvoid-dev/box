@@ -5,9 +5,8 @@ relations to make the code more flexible, testable, and maintainable.
 
 ## Documentation
 
-The separated [documentation repository](https://gitlab.com/valvoid/box/docs)
-also has the [user-friendly output](https://valvoid.com/registry/packages/104/box-php-dependency-injection-container/docs/prologue/box) and contains information about the
-following key features:
+The separate [documentation repository](https://github.com/valvoid-dev/box-docs)
+also has the [user-friendly version](https://valvoid.com/registry/packages/104/box-php-dependency-injection-container/docs/prologue/box) and covers the following key features:
 
 ### Default Arguments
 
