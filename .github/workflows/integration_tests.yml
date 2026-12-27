@@ -27,4 +27,4 @@ jobs:
           apk add --update --no-cache --virtual .build-dependencies $PHPIZE_DEPS
           docker-php-ext-configure zip
           docker-php-ext-install zip
-      - run: php reflex integrations
+      - run: php tests/integrations.php
